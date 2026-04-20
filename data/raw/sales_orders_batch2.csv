@@ -1,0 +1,18 @@
+order_id,order_date,customer_id,customer_name,region,material_code,material_desc,quantity,unit_price,currency,sales_org,distribution_channel,plant,delivery_status,billing_status
+SO-1016,2024-03-08,CUST-013,L&T Construction,North,MAT-8801,Construction Equipment,2,1250000.00,INR,1000,10,PL03,Delivered,Billed
+SO-1017,2024-03-12,CUST-004,Mahindra Group,North,MAT-2205,EV Battery Module,25,35000.00,INR,1000,10,PL03,Delivered,Billed
+SO-1018,2024-03-15,CUST-014,Hindustan Unilever,West,MAT-4402,FMCG Packaging,1000,180.00,INR,2000,20,PL01,Delivered,Billed
+SO-1019,2024-03-20,CUST-005,Wipro Ltd,South,MAT-3305,AI Hardware Accelerator,3,420000.00,INR,1000,10,PL02,In Transit,Pending
+SO-1020,2024-03-25,CUST-015,NTPC Limited,North,MAT-9901,Power Grid Component,6,780000.00,INR,1000,10,PL03,Delivered,Billed
+SO-1021,2024-04-02,CUST-006,ITC Limited,East,MAT-4403,Paper & Board Stock,800,450.00,INR,2000,20,PL04,Delivered,Billed
+SO-1022,2024-04-05,CUST-007,Bajaj Auto,West,MAT-2206,Electric Motor Assembly,60,22000.00,INR,1000,10,PL01,Delivered,Billed
+SO-1023,2024-04-10,CUST-010,Godrej Industries,West,MAT-5503,Specialty Chemical,90,3200.00,INR,2000,20,PL01,Delivered,Billed
+SO-1024,2024-04-15,CUST-016,Maruti Suzuki,North,MAT-2207,Sheet Metal Components,200,6500.00,INR,1000,10,PL03,In Transit,Pending
+SO-1025,2024-04-18,CUST-011,Sun Pharma,South,MAT-6602,Pharma Processing Unit,4,350000.00,INR,1000,10,PL02,Delivered,Billed
+SO-1026,2024-04-22,CUST-017,Coal India,East,MAT-9902,Heavy Machinery Part,8,560000.00,INR,1000,10,PL04,Delivered,Billed
+SO-1027,2024-04-25,CUST-009,Asian Paints,West,MAT-5504,Pigment Concentrate,400,890.00,INR,2000,20,PL01,Delivered,Billed
+SO-1028,2024-04-28,CUST-018,Dr. Reddys Lab,South,MAT-6603,Biotech Equipment,2,980000.00,INR,1000,10,PL02,Delivered,Billed
+SO-1029,2024-05-03,CUST-013,L&T Construction,North,MAT-8802,Crane Attachment,1,2100000.00,INR,1000,10,PL03,In Transit,Pending
+SO-1030,2024-05-08,CUST-016,Maruti Suzuki,North,MAT-2208,Suspension System,120,14500.00,INR,1000,10,PL03,Delivered,Billed
+SO-1031,,CUST-019,BadData Corp,,,MAT-XXXX,,abc,INR,,,PL99,Unknown,Unknown
+SO-1032,2024-05-12,CUST-020,Adani Ports,West,MAT-9903,Port Handling Equipment,5,680000.00,INR,1000,10,PL01,Delivered,Billed
